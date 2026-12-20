@@ -1,0 +1,9 @@
+# Hasil kompilasi
+*.exe
+*.o
+*.out
+a.out
+parknode
+
+# Berkas editor
+.vscode/
